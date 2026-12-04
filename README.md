@@ -23,7 +23,7 @@
 [<img align="left" height="94px" width="94px" alt="Bagaggio" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnCKTc8UmnNAt6K2keugTVNKMfqY7B2Hlbwg&s"/>](https://www.bagaggio.com.br/institucional/quem-somos)
 **Web Developer** \
 [**Bagaggio**](https://www.bagaggio.com.br/institucional/quem-somos) • Estágio \
-Linguagens & Tecnologias: `TypeScript`, `Node`, `Angular`, `Python`, `FastAPI`, `PostgreSQL`, `Docker`, `RabbitMQ`, `Redis`
+Linguagens & Tecnologias: `TypeScript`, `Node`, `Angular`, `PrimeNG`, `Python`, `FastAPI`, `PostgreSQL`, `Docker`, `RabbitMQ`, `Redis`, `GIT`
 
 <br clear="left"/>
 <br/>
