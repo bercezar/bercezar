@@ -1,94 +1,177 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,20,30,40&height=180&section=header&text=Bernardo%20Cezar&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Full-Stack&descSize=16&descAlignY=62" width="100%" />
-</div>
+
+<!-- HEADER -->
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,20,30,40&height=180&section=header&text=Bernardo%20Cezar&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Full-Stack&descSize=16&descAlignY=62" width="100%" alt="Bernardo Cezar | Full Stack Developer"/>
 </div>
 
----
-
-### 💻 Sobre mim
-
-- 🎓 **Sistemas de Informação** na UniLaSalle-RJ.
-- 🏠 **Niterói - RJ**.
-- ⚡ *"Código sem bugs? Quase nunca, mas sempre na try de melhorar!"*
-
----
-
-### 💼 Experiência
-
-[<img align="left" height="94px" width="94px" alt="Bagaggio" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnCKTc8UmnNAt6K2keugTVNKMfqY7B2Hlbwg&s"/>](https://www.bagaggio.com.br/institucional/quem-somos)
-**Web Developer** \
-[**Bagaggio**](https://www.bagaggio.com.br/institucional/quem-somos) • Estágio \
-Linguagens & Tecnologias: `TypeScript`, `Node`, `Angular`, `PrimeNG`, `Python`, `FastAPI`, `PostgreSQL`, `Docker`, `RabbitMQ`, `Redis`, `GIT`
-
-<br clear="left"/>
-<br/>
-
-[<img align="left" height="94px" width="94px" alt="Grupo Águas do Brasil" src="grupo-aguas-do-brasil.png"/>](https://www.grupoaguasdobrasil.com.br/)
-**Automation Developer** \
-[**Grupo Águas do Brasil**](https://www.grupoaguasdobrasil.com.br/) • Estágio \
-Linguagens & Tecnologias: `Python`, `Selenium`, `TIR`, `Azure DevOps`, `Oracle SQL Developer`, `GIT`
-
-<br clear="left"/>
-
----
-
-### 🛠️ Stacks
-
-#### ⚙️ Back-end
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="60" title="Python" alt="Python" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="60" title="FastAPI" alt="FastAPI" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="60" title="Node.js" alt="Node.js" style="margin-right: 30px;">
-  <img src="https://cdn.simpleicons.org/express/FFFFFF" width="60" title="Express" alt="Express" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="60" title="Java" alt="Java" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="60" title="Spring Boot" alt="Spring Boot">
+<p align="center">
+  <a href="https://www.linkedin.com/in/bernardocezaralvesdeoliveira/">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:b.cezar1812@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://instagram.com/ber_cezar">
+    <img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
 </p>
 
-#### 💻 Front-end
+<!-- ABOUT ME -->
+
+## Sobre mim
+
+Desenvolvedor **Full Stack** e estudante de **Sistemas de Informação na UniLaSalle-RJ**, com experiência em desenvolvimento web e automação de processos.
+
+Atualmente, trabalho no desenvolvimento de aplicações web utilizando principalmente **Python, FastAPI, Angular e TypeScript**.
+
+Tenho interesse em engenharia de software, arquitetura de sistemas, desenvolvimento de APIs e inteligência artificial.
+
+- **Formação:** Sistemas de Informação — UniLaSalle-RJ
+- **Localização:** Niterói, RJ — Brasil
+
+> Código sem bugs? Quase nunca, mas sempre na `try` de melhorar!
+
+<!-- PROFESSIONAL EXPERIENCE -->
+
+## Experiência profissional
+
+<table>
+  <tr>
+    <td width="100" align="center">
+      <a href="https://www.bagaggio.com.br/institucional/quem-somos">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnCKTc8UmnNAt6K2keugTVNKMfqY7B2Hlbwg&s" width="80" alt="Bagaggio"/>
+      </a>
+    </td>
+    <td>
+      <strong>Web Developer</strong>
+      <br/>
+      <a href="https://www.bagaggio.com.br/institucional/quem-somos">Bagaggio</a> · Estágio
+      <br/><br/>
+      Desenvolvimento e manutenção de aplicações web Full Stack.
+      <br/><br/>
+      <code>Python</code>
+      <code>FastAPI</code>
+      <code>TypeScript</code>
+      <code>Angular</code>
+      <code>Node.js</code>
+      <code>PrimeNG</code>
+      <code>PostgreSQL</code>
+      <code>Redis</code>
+      <code>RabbitMQ</code>
+      <code>Docker</code>
+      <code>Git</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="100" align="center">
+      <a href="https://www.grupoaguasdobrasil.com.br/">
+        <img src="./grupo-aguas-do-brasil.png" width="80" alt="Grupo Águas do Brasil"/>
+      </a>
+    </td>
+    <td>
+      <strong>Automation Developer</strong>
+      <br/>
+      <a href="https://www.grupoaguasdobrasil.com.br/">Grupo Águas do Brasil</a> · Estágio
+      <br/><br/>
+      Desenvolvimento de automações e otimização de processos.
+      <br/><br/>
+      <code>Python</code>
+      <code>Selenium</code>
+      <code>TIR</code>
+      <code>Azure DevOps</code>
+      <code>Oracle SQL Developer</code>
+      <code>Git</code>
+    </td>
+  </tr>
+</table>
+
+<!-- TECH STACK -->
+
+## Tech Stack
+
+### Backend
+
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="60" title="JavaScript" alt="JavaScript" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="60" title="TypeScript" alt="TypeScript" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="60" title="Angular" alt="Angular" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="60" title="React" alt="React" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="60" title="Tailwind CSS" alt="Tailwind CSS">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,java,spring&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,java,spring&theme=light" alt="Backend technologies"/>
+  </picture>
 </p>
 
-#### 🗄️ Banco de Dados & Cache
+`Python` `FastAPI` `Node.js` `Express` `Java` `Spring Boot`
+
+### Frontend
+
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="60" title="PostgreSQL" alt="PostgreSQL" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="60" title="MySQL" alt="MySQL" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="60" title="Redis" alt="Redis" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg" width="60" title="RabbitMQ" alt="RabbitMQ">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,angular,react,tailwind&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=ts,js,angular,react,tailwind&theme=light" alt="Frontend technologies"/>
+  </picture>
 </p>
 
-#### 🛠️ DevOps, Testes & Ferramentas
+`TypeScript` `JavaScript` `Angular` `React` `Tailwind CSS` `PrimeNG`
+
+### Databases & Cache
+
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="60" title="Docker" alt="Docker" style="margin-right: 30px;">
-  <img src="https://cdn.simpleicons.org/cypress/FFFFFF" width="60" title="Cypress" alt="Cypress" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="60" title="Visual Studio Code" alt="Visual Studio Code" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" width="60" title="IntelliJ IDEA" alt="IntelliJ IDEA" style="margin-right: 30px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" width="60" title="Eclipse" alt="Eclipse">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=light" alt="Databases and cache"/>
+  </picture>
 </p>
 
----
+`PostgreSQL` `MySQL` `Redis` `Oracle SQL Developer`
 
+### Infrastructure & Messaging
 
-### 📫 Onde me encontrar
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,rabbitmq,git&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=docker,rabbitmq,git&theme=light" alt="Infrastructure and messaging"/>
+  </picture>
+</p>
 
-<a href="mailto:b.cezar1812@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+`Docker` `RabbitMQ` `Git` `Azure DevOps`
 
-<a href="https://www.linkedin.com/in/bernardocezaralvesdeoliveira/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+### Testing & Automation
 
-<a href="https://instagram.com/ber_cezar" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=selenium,cypress&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=selenium,cypress&theme=light" alt="Testing and automation"/>
+  </picture>
+</p>
 
+`Selenium` `Cypress` `TIR`
+
+### Development Tools
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,idea,eclipse&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=vscode,idea,eclipse&theme=light" alt="Development tools"/>
+  </picture>
+</p>
+
+`Visual Studio Code` `IntelliJ IDEA` `Eclipse`
+
+<!-- ENGINEERING INTERESTS -->
+
+## Engineering Interests
+
+```text
+Software Engineering
+├── Software Architecture
+├── Backend Development
+├── API Design & Integration
+├── Distributed Systems
+├── Databases & Messaging
+└── Artificial Intelligence
+```
+
+<!-- FOOTER -->
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,20,30,40&height=100&section=footer" width="100%" alt="Footer"/>
+</div>
