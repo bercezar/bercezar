@@ -70,7 +70,6 @@ Linguagens & Tecnologias: `Python`, `Selenium`, `TIR`, `Azure DevOps`, `Oracle S
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="60" title="Docker" alt="Docker" style="margin-right: 30px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="60" title="Git" alt="Git" style="margin-right: 30px;">
-  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="60" title="GitHub" alt="GitHub" style="margin-right: 30px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" width="60" title="Azure DevOps" alt="Azure DevOps" style="margin-right: 30px;">
   <img src="https://cdn.simpleicons.org/cypress/FFFFFF" width="60" title="Cypress" alt="Cypress" style="margin-right: 30px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" width="60" title="Selenium" alt="Selenium" style="margin-right: 30px;">
